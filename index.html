@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10151d">
+<title>FBI // Special Investigation Bureau</title>
+<style>
+:root{--bg:#10151d;--panel:#171f2a;--panel2:#202b38;--line:#344252;--text:#e8edf3;--muted:#9aa8b7;--gold:#d7b66d;--red:#e15b61;--blue:#6fa6d8}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% -20%,#28384a,#10151d 60%);color:var(--text);font-family:Arial,Helvetica,sans-serif;min-height:100vh}.wrap{width:min(980px,92%);margin:auto}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px 0;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:1px}.seal{width:42px;height:42px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:19px}.brand small{display:block;font-size:9px;color:var(--muted);letter-spacing:2px;margin-top:4px}.status{font-size:10px;color:#a8d8b8;border:1px solid #365747;padding:8px 10px;border-radius:3px}.screen{display:none;padding:36px 0 65px}.screen.active{display:block}.hero{text-align:center;padding:35px 0}.eyebrow{font-size:10px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.hero h1{font:900 clamp(34px,7vw,66px)/1.05 Georgia,serif;margin:15px 0;color:#f0e7d4}.hero h1 span{color:var(--gold)}.sub{color:var(--muted);font-size:13px;line-height:1.8}.panel{background:linear-gradient(145deg,#1b2531,#141c26);border:1px solid var(--line);border-radius:6px;padding:22px;box-shadow:0 18px 45px #0004}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.stat{padding:14px;background:#111923;border:1px solid #2b3948;border-radius:4px}.stat label{display:block;color:var(--muted);font-size:9px;letter-spacing:1px;margin-bottom:8px}.stat b{font-size:12px;color:#d8e4ef}.btn{background:var(--gold);color:#171717;border:0;border-radius:3px;padding:13px 18px;font-weight:800;letter-spacing:1px;font-size:11px;cursor:pointer;transition:.2s}.btn:hover{filter:brightness(1.1);transform:translateY(-1px)}.btn.secondary{background:transparent;border:1px solid var(--gold);color:var(--gold)}.btn.red{background:var(--red);color:white}.center{text-align:center}.terminal{background:#0b1017;border:1px solid #354353;border-radius:4px;padding:17px;min-height:150px;color:#c6d5e3;font:12px/1.85 Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere}.bar{height:8px;background:#303b48;border-radius:10px;overflow:hidden;margin:14px 0}.bar span{display:block;width:0;height:100%;background:var(--gold);transition:width .25s}.field{margin:14px 0}.field label{display:block;font-size:10px;color:var(--muted);letter-spacing:1px;margin-bottom:7px}.field input,.field select{width:100%;padding:12px;background:#0e151e;border:1px solid #3a4858;border-radius:3px;color:var(--text);outline:none}.field input:focus,.field select:focus{border-color:var(--gold)}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stamp{display:inline-block;border:3px solid var(--red);color:var(--red);padding:7px 13px;font-weight:900;letter-spacing:3px;transform:rotate(-5deg);font-size:13px}.casehead{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.casehead h2{font:700 26px Georgia,serif;margin:8px 0}.modules{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:18px 0}.module{background:#111923;border:1px solid #344252;padding:17px;border-radius:4px}.module h3{font:700 16px Georgia,serif;margin:0 0 8px;color:#f0e7d4}.module p{font-size:11px;color:var(--muted);line-height:1.6;min-height:32px}.module button{font-size:10px;padding:9px 11px}.result{margin-top:14px;background:#111923;border-left:3px solid var(--gold);padding:14px;font:12px/1.8 Consolas,monospace;color:#d8e4ef}.file{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px;background:#111923;border:1px solid #303d4b;margin:8px 0;font:11px Consolas,monospace}.file button{background:none;border:0;color:var(--gold);cursor:pointer}.redacted{background:#05070a;color:#05070a;padding:0 4px;user-select:none}.alert{background:#351d22;border:1px solid #87444b;padding:16px;border-radius:4px;color:#ffd8db}.report{border:1px solid var(--gold);padding:24px;background:#f0eadc;color:#1d2530;position:relative}.report h2{font:700 28px Georgia,serif;text-align:center;margin:8px 0}.report p{font:12px/1.8 Georgia,serif}.report .seal{margin:auto;width:54px;height:54px}.report .stamp{position:absolute;right:15px;top:18px;font-size:10px}.reportline{border-bottom:1px solid #b9b19f;padding:9px 0;font-size:12px}.toast{display:none;position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#253342;border:1px solid var(--gold);padding:12px 16px;border-radius:4px;font-size:12px;z-index:5}footer{text-align:center;border-top:1px solid var(--line);padding:22px;color:#718091;font-size:10px;line-height:1.7}.blink{animation:blink 1s steps(2,start) infinite}@keyframes blink{to{visibility:hidden}}@media(max-width:650px){.grid{grid-template-columns:1fr}.formgrid,.modules{grid-template-columns:1fr}.screen{padding-top:22px}.panel{padding:16px}.hero{padding:22px 0}.status{font-size:8px}.top{align-items:flex-start}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+ <div class="brand"><div class="seal">★</div><div>FEDERAL INVESTIGATION<small>SPECIAL CASES DIVISION · FICTIONAL</small></div></div>
+ <div class="status">● SECURE CONNECTION</div>
+</header>
+
+<section id="home" class="screen active">
+ <div class="hero">
+  <div class="eyebrow">Special Investigation Bureau</div>
+  <h1>YOU HAVE BEEN<br><span>SUMMONED.</span></h1>
+  <p class="sub">Sebuah berkas investigasi telah dibuat atas nama Anda.<br>Silakan tinjau pemberitahuan resmi berikut.</p>
+ </div>
+ <div class="panel">
+  <div class="casehead"><div><div class="eyebrow">OFFICIAL NOTICE</div><h2>PEMBERITAHUAN PEMERIKSAAN</h2></div><div class="stamp">CONFIDENTIAL</div></div>
+  <p class="sub">Penerima pemberitahuan diminta melakukan pemeriksaan identitas untuk membantu proses investigasi simulasi.</p>
+  <div class="grid">
+   <div class="stat"><label>CASE NUMBER</label><b>FBI-26-0471</b></div>
+   <div class="stat"><label>PRIORITY</label><b style="color:var(--gold)">UNUSUAL</b></div>
+   <div class="stat"><label>CASE STATUS</label><b>OPEN</b></div>
+  </div>
+  <div class="center"><button class="btn" onclick="startBriefing()">READ CASE FILE →</button></div>
+  <p class="sub center" style="font-size:10px;margin-top:16px">SIMULASI FIKTIF UNTUK HIBURAN. BUKAN SITUS ATAU PEMBERITAHUAN RESMI FBI.</p>
+ </div>
+</section>
+
+<section id="briefing" class="screen">
+ <div class="eyebrow">01 / CASE BRIEFING</div><h2 style="font:700 28px Georgia,serif">Ringkasan Kasus</h2>
+ <div class="panel">
+  <div class="terminal" id="briefLog"></div><div class="bar"><span id="briefBar"></span></div>
+  <p class="sub">Mohon tunggu. Petugas sedang menyiapkan dokumen investigasi.</p>
+ </div>
+</section>
+
+<section id="identity" class="screen">
+ <div class="eyebrow">02 / SUBJECT IDENTIFICATION</div><h2 style="font:700 28px Georgia,serif">Data Terperiksa</h2>
+ <div class="panel">
+  <p class="sub">Isi informasi berikut untuk melanjutkan pemeriksaan berkas.</p>
+  <div class="formgrid">
+   <div class="field"><label>NAMA / ALIAS</label><input id="name" maxlength="28" placeholder="Nama panggilan"></div>
+   <div class="field"><label>USIA</label><input id="age" type="number" min="1" max="120" placeholder="Usia"></div>
+  </div>
+  <div class="field"><label>KEGIATAN TERAKHIR</label><select id="habit"><option>Scrolling media sosial terlalu lama</option><option>Menunda pekerjaan penting</option><option>Mengirim meme ke teman</option><option>Tidur di waktu yang tidak tepat</option><option>Tidak melakukan apa-apa</option></select></div>
+  <button class="btn" onclick="verify()">VERIFY IDENTITY</button>
+  <div id="verifyResult"></div>
+ </div>
+</section>
+
+<section id="case" class="screen">
+ <div class="casehead"><div><div class="eyebrow">03 / ACTIVE INVESTIGATION</div><h2>Case File: The Mystery</h2></div><span class="stamp">TOP SECRET</span></div>
+ <div class="grid">
+  <div class="stat"><label>SUBJECT</label><b id="subjectName">UNKNOWN</b></div>
+  <div class="stat"><label>THREAT LEVEL</label><b style="color:var(--gold)">QUESTIONABLE</b></div>
+  <div class="stat"><label>AGENT STATUS</label><b>INVESTIGATING</b></div>
+ </div>
+ <div class="modules">
+  <div class="module"><h3>▣ Surveillance Notes</h3><p>Catatan pengamatan aktivitas subjek.</p><button class="btn secondary" onclick="module('surveillance')">OPEN NOTES</button></div>
+  <div class="module"><h3>⌕ Witness Statements</h3><p>Membaca kesaksian saksi yang tidak terlalu meyakinkan.</p><button class="btn secondary" onclick="module('witness')">VIEW STATEMENTS</button></div>
+  <div class="module"><h3>▤ Evidence Locker</h3><p>Membuka barang bukti yang berhasil dikumpulkan.</p><button class="btn secondary" onclick="evidence()">ACCESS EVIDENCE</button></div>
+  <div class="module"><h3>◎ Suspect Profile</h3><p>Melihat profil dan tingkat kegabutan subjek.</p><button class="btn secondary" onclick="module('profile')">VIEW PROFILE</button></div>
+ </div>
+ <div id="caseOutput"></div>
+ <div class="panel" style="margin-top:15px"><div class="eyebrow">AGENT'S DESK</div><p class="sub">Apakah Anda siap mengambil keputusan?</p><button class="btn red" onclick="escalate()">ESCALATE INVESTIGATION</button></div>
+</section>
+
+<section id="alert" class="screen">
+ <div class="alert center">
+  <div class="eyebrow" style="color:#ff9da4">URGENT CASE UPDATE</div>
+  <h1 style="font:900 clamp(28px,6vw,48px) Georgia,serif">SUBJECT<br>IDENTIFIED</h1>
+  <div class="terminal" id="alertLog" style="text-align:left"></div>
+  <p><b>Petugas menemukan sesuatu yang tidak terduga...</b></p>
+  <button class="btn red" onclick="reveal()">OPEN FINAL FINDINGS</button>
+ </div>
+</section>
+
+<section id="reveal" class="screen">
+ <div class="hero">
+  <div class="stamp">CASE SOLVED</div>
+  <h1 style="font-size:clamp(34px,7vw,58px)">INVESTIGATION<br><span>COMPLETE.</span></h1>
+  <p class="sub">Setelah penyelidikan panjang, tim akhirnya menemukan fakta sebenarnya.</p>
+ </div>
+ <div class="panel center">
+  <div class="eyebrow">FINAL DISCOVERY</div>
+  <h2 style="font:700 29px Georgia,serif;color:var(--gold)">KAMU TERLALU GABUT.</h2>
+  <p class="sub">Tidak ada kasus kriminal. Tidak ada penyelidikan sungguhan. Kamu baru saja mengikuti prank investigasi fiktif. 😂</p>
+  <button class="btn" onclick="showReport()">VIEW OFFICIAL-ISH REPORT →</button>
+ </div>
+</section>
+
+<section id="report" class="screen">
+ <div class="report">
+  <div class="stamp">NOT OFFICIAL</div>
+  <div class="seal">★</div>
+  <div class="center" style="font-size:9px;letter-spacing:2px;margin-top:8px">SPECIAL INVESTIGATION BUREAU · PARODY DIVISION</div>
+  <h2>SUBJECT EVALUATION</h2>
+  <div style="border-top:2px solid #333;border-bottom:2px solid #333;padding:8px;text-align:center;font-size:10px">CASE FILE: FBI-26-0471 / FINAL DOCUMENT</div>
+  <div class="reportline"><b>SUBJECT NAME:</b> <span id="rName"></span></div>
+  <div class="reportline"><b>CLASSIFICATION:</b> Professional Time Waster</div>
+  <div class="reportline"><b>CASE STATUS:</b> Closed due to excessive silliness</div>
+  <div class="reportline"><b>THREAT LEVEL:</b> Harmless, but very gabut</div>
+  <p><b>INVESTIGATOR'S CONCLUSION</b><br>Subjek diduga memiliki kemampuan luar biasa dalam menunda aktivitas, membuka aplikasi tanpa tujuan, dan berkata "nanti dulu" secara berulang.</p>
+  <p><b>RECOMMENDATION</b><br>Segera berikan makanan, hiburan, teman ngobrol, atau tugas ringan agar subjek kembali produktif.</p>
+  <div class="center" style="margin:24px 0 8px"><div class="stamp">CASE CLOSED</div></div>
+  <p class="center" style="font-size:9px;color:#626262">Dokumen parodi. Tidak diterbitkan atau disahkan oleh lembaga pemerintah mana pun.</p>
+ </div>
+ <div class="center" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px">
+  <button class="btn" onclick="share()">SHARE THE CASE</button><button class="btn secondary" onclick="restart()">NEW INVESTIGATION</button>
+ </div>
+</section>
+</div>
+<footer>FICTIONAL INVESTIGATION EXPERIENCE · CREATED FOR FUN<br>Not affiliated with the Federal Bureau of Investigation or any government agency.</footer>
+<div class="toast" id="toast"></div>
+<script>
+let subject={name:'UNKNOWN',age:'',habit:''};const $=id=>document.getElementById(id);
+function go(id){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));$(id).classList.add('active');scrollTo({top:0,behavior:'smooth'})}
+function toast(s){$('toast').textContent=s;$('toast').style.display='block';setTimeout(()=>$('toast').style.display='none',2400)}
+function safe(s){return s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function startBriefing(){go('briefing');let lines=['[CASE] Opening case file FBI-26-0471...','[INFO] Reviewing unusual activity report...','[INFO] Consulting the Department of Random Questions...','[WARN] Subject may be dangerously bored.','[OK] Investigation team assigned.','[OK] Preparing identity verification...'];let i=0;let t=setInterval(()=>{if(i<lines.length){$('briefLog').textContent+=lines[i]+'\\n';$('briefBar').style.width=(++i/lines.length*100)+'%'}else{clearInterval(t);setTimeout(()=>go('identity'),500)}},480)}
+function verify(){let n=$('name').value.trim();if(!n){toast('Nama alias wajib diisi.');$('name').focus();return}subject={name:n,age:$('age').value,habit:$('habit').value};$('verifyResult').innerHTML='<div class="terminal" id="verifyLog"></div><div class="bar"><span id="verifyBar"></span></div>';let a=['Cross-checking subject alias...','Reviewing reported activity...','Comparing with highly classified snack records...','Identity match: 100% (probably)','SUBJECT PROFILE CREATED.'];let i=0;let t=setInterval(()=>{if(i<a.length){$('verifyLog').textContent+=a[i]+'\\n';$('verifyBar').style.width=(++i/a.length*100)+'%'}else{clearInterval(t);$('verifyResult').innerHTML+='<div class="result">IDENTITY CONFIRMED: <b>'+safe(subject.name)+'</b><br>Age: '+(subject.age||'Undisclosed')+'<br>Current activity: '+safe(subject.habit)+'<br>Investigation status: suspiciously idle.</div><button class="btn" style="margin-top:14px" onclick="enterCase()">ENTER CASE ROOM →</button>'}},420)}
+function enterCase(){$('subjectName').textContent=subject.name.toUpperCase();go('case')}
+function module(type){let data={surveillance:['SURVEILLANCE LOG','08:12 - Subjek membuka ponsel.','08:13 - Subjek lupa tujuan membuka ponsel.','08:17 - Subjek kembali scrolling.','CONCLUSION: Activity level remains mysterious.'],witness:['WITNESS STATEMENT','Witness A: "Dia bilang OTW, tapi masih di rumah."','Witness B: "Dia bilang lima menit, ternyata satu jam."','Witness C: "Saya tidak tahu, saya cuma lewat."','STATEMENT RELIABILITY: questionable.'],profile:['SUBJECT PROFILE','Name: '+subject.name,'Known behavior: '+subject.habit,'Productivity estimate: 4%','Gabut probability: 98.7%','Recommended action: touch grass.']};$('caseOutput').innerHTML='<div class="panel"><div class="eyebrow">'+data[type][0]+'</div><div class="terminal" id="out"></div></div>';let i=1;let t=setInterval(()=>{if(i<data[type].length){$('out').textContent+=data[type][i++]+'\\n'}else clearInterval(t)},360)}
+function evidence(){$('caseOutput').innerHTML='<div class="panel"><div class="eyebrow">EVIDENCE LOCKER / ITEM LIST</div><div class="file"><span>📱 Phone usage report</span><button onclick="openEvidence(0)">INSPECT</button></div><div class="file"><span>🍜 Instant noodle receipt</span><button onclick="openEvidence(1)">INSPECT</button></div><div class="file"><span>🛏️ Pillow fingerprint</span><button onclick="openEvidence(2)">INSPECT</button></div><div id="evidenceOut"></div></div>'}
+function openEvidence(i){let a=['Screen time: "sebentar" ternyata 6 jam.','Pembelian mi instan pukul 02.13. Alasan: lapar mendadak.','Sidik bantal terdeteksi. Subjek memiliki hubungan dekat dengan kasur.'];$('evidenceOut').innerHTML='<div class="result">'+a[i]+'</div>'}
+function escalate(){go('alert');let a=['[URGENT] New evidence received...','[MATCH] Subject identity confirmed...','[ANALYSIS] Motive: mencari hiburan gratis.','[RESULT] No crime detected. Only extreme boredom.'];let i=0;let t=setInterval(()=>{if(i<a.length){$('alertLog').textContent+=a[i++]+'\\n'}else clearInterval(t)},650)}
+function reveal(){go('reveal')}
+function showReport(){$('rName').textContent=subject.name;go('report')}
+function share(){let msg='Aku baru saja dipanggil untuk investigasi rahasia 😂 Hasilnya: '+subject.name+' diklasifikasikan sebagai Professional Time Waster. Coba buka simulasi FBI ini juga!';if(navigator.share)navigator.share({title:'Case Closed',text:msg}).catch(()=>{});else if(navigator.clipboard)navigator.clipboard.writeText(msg).then(()=>toast('Pesan hasil disalin!')).catch(()=>toast(msg));else toast(msg)}
+function restart(){subject={name:'UNKNOWN',age:'',habit:''};$('name').value='';$('age').value='';go('home')}
+</script>
+</body>
+</html>
